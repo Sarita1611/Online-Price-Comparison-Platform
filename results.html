@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+    
+    
+    *{
+        margin: 0;
+        padding: 0;     
+        box-sizing:border-box;
+        
+
+    }
+
+
+#head {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 999; /* ensures it stays above other elements */
+  background: white;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 20px;
+  /* margin-bottom: 20rem; */
+
+}
+
+ /* img{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    margin-left: 70px;
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+    -o-border-radius: 50%;
+} */
+
+    #phone_bar{
+        display:none;
+        color: black;
+        font-size: 25px;
+        padding-right: 25px;
+      
+    }
+    .navbar {
+    transition: all 0.3s ease;
+}
+ .nav-li {
+    display: flex;
+    list-style: none;
+   /* font-style: italic; */
+
+    
+}
+.header_text{
+  font-size: 1.7rem;
+}
+
+.navbar .nav-li a{
+    text-transform: uppercase;
+   
+    text-decoration: none;
+   font-size: 1.15rem;
+     color: black;
+     padding: 0px 40px;  
+    transition: all 0.3s ease;
+    position: relative;
+    
+     
+     /* text-shadow: 0 0 5px #FFF, 0 0 6px #FFF, 0 0 8px #FFF, 0 0 8px #ecf7e9, 0 0 8px #e5efe3, 0 0 8px #ebf3e9, 0 0 8px #e6e8e5, 0 0 8px #dbe6d9;
+color: #FFFFFF; */
+
+}
+
+.navbar .nav-li a:hover{
+    /* text-shadow: 0 0 5px #FFF, 0 0 10px #FFF, 0 0 15px #FFF, 0 0 20px #fa0808, 0 0 30px #ff0606, 0 0 40px #fe0505, 0 0 55px #f10808, 0 0 75px #fb3f3f; */
+    
+    width: 100%;
+    color: pink;
+    
+}
+
+
+.navbar .nav-li a::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: linear-gradient(45deg, pink, white   );
+    transition: width 0.3s ease;
+}
+.nav-li a:hover::after {
+    width: 100%;
+}
+
+     body {
+        font-family: Arial, sans-serif;
+        /* padding: 20px; */
+        /* background-color: #f4f4f4; */
+        
+      }
+      
+      h1 {
+        text-align: center;
+        color: #333;
+      }
+
+     @media screen and (max-width: 480px) {
+    #head {
+      
+
+        img{
+            width: 30px;
+            height: 30px;
+            margin-left: 35px;
+            
+
+        }
+        .navbar{
+            display: none;
+        }
+        #phone_bar{
+            display: block;
+            margin-right: 10px;
+            font-size: 30px;
+        }
+
+      
+    }
+}
+      
+      .product-list {
+        /* margin-top: 10rem; */
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-around;
+        /* height: 1000vh; */
+        width: 100vw;
+        background-color:rgb(245, 250, 251) ; 
+          /* background-image: url("https://static.wixstatic.com/media/45d10e_66981a9a17a24738b0a34e6616de9da3~mv2_d_5740_2763_s_4_2.jpg/v1/fill/w_1960,h_1302,al_c,q_90,usm_0.66_1.00_0.01,enc_auto/45d10e_66981a9a17a24738b0a34e6616de9da3~mv2_d_5740_2763_s_4_2.jpg"); */
+        /* background-image: url("https://static.wixstatic.com/media/45d10e_a3a66116cdfa48188a5c7abbc509a2d5~mv2.jpg/v1/fill/w_1920,h_1158,al_c,q_90,enc_auto/45d10e_a3a66116cdfa48188a5c7abbc509a2d5~mv2.jpg"); */
+        /* background-image: url("https://static.wixstatic.com/media/45d10e_8ea5dbebfc474db6bcad74e213948943~mv2_d_3593_1750_s_2.jpg/v1/fill/w_1960,h_1302,al_c,q_90,usm_0.66_1.00_0.01,enc_auto/45d10e_8ea5dbebfc474db6bcad74e213948943~mv2_d_3593_1750_s_2.jpg"); */
+        /* background-image: url("https://static.wixstatic.com/media/84770f_44e3162df7dc4eb69d6d3f848b26416d~mv2.jpg/v1/fit/w_1720,h_688,q_90/84770f_44e3162df7dc4eb69d6d3f848b26416d~mv2.webp"); */
+        /* background-image: url("https://static.wixstatic.com/media/9c608a_7d9de449a648410da73ef0a01325f7a9.png/v1/fill/w_1920,h_1007,al_c,q_90,usm_0.66_1.00_0.01,enc_auto/9c608a_7d9de449a648410da73ef0a01325f7a9.png");   */
+        background-repeat: repeat-y;
+        background-position: center;
+         margin-top: 60px;
+       
+      }
+      
+     .product-card {
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.35);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+  margin: 20px;
+  padding: 25px;
+  width: 290px;
+  height: 35rem;
+  text-align: center;
+  transition: all 0.3s ease;
+  overflow: hidden;
+  position: relative;
+}
+
+.product-card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 16px 30px rgba(247, 142, 4, 0.3);
+}
+
+.product-card img {
+  width: 15rem;
+  height: 15rem;
+  object-fit: cover;
+  border-radius: 12px;
+  transition: transform 0.5s ease;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
+
+.product-card img:hover {
+  transform: scale(1.1) rotate(1deg);
+}
+
+.product-card h2 {
+  font-size: 20px;
+  margin-top: 15px;
+  font-weight: 600;
+  color: #1e1e1e;
+  letter-spacing: 0.5px;
+  
+   display: -webkit-box;
+  -webkit-line-clamp: 2;    /* number of lines to show */
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 250px;
+}
+
+.product-card p {
+  font-size: 14px;
+  color: #333;
+  margin: 10px 0;
+  line-height: 1.5;
+}
+
+.product-card a {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 8px 14px;
+  margin-bottom: 10px;
+  /* padding-bottom: 1rem; */
+  font-size: 14px;
+  font-weight: 600;
+  color: #fff;
+  background-color: #ff9500;
+   background: linear-gradient(to right, #ff7e5f, #feb47b);
+   /* background: linear-gradient(to right, #6a11cb, #2575fc);
+background: linear-gradient(to right, #ff512f, #dd2476);
+background: linear-gradient(to right, #11998e, #38ef7d);
+background: linear-gradient(to right, #00c6ff, #0072ff);
+background: linear-gradient(to right, #f7971e, #ffd200);
+background: linear-gradient(to right, #434343, #000000); */
+/* background: linear-gradient(to right, #feda75, #fa7e1e, #d62976, #962fbf, #4f5bd5); */
+/* background: linear-gradient(to right, #ff6ec4, #7873f5); */
+
+
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+  
+}
+
+.product-card a:hover {
+  background-color: #e67e00;
+  transform: scale(1.05);
+  color: white;
+}
+
+.sec_anc {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  margin-top: 15px;
+  padding: 10px 15px;
+  background-color: #f7c948;
+  color: #000;
+  font-weight: bold;
+  border-radius: 8px;
+  transition: background-color 0.3s ease;
+}
+
+.sec_anc:hover {
+  background-color: #f0b429;
+  color: #fff;
+  cursor: pointer;
+}
+
+      </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Display</title>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="styles.css"> <!-- Add your CSS file for styling -->
+</head>
+<body>
+ 
+
+    <header id="head">
+        <h1 class="header_text">Quick Compare</h1>
+       
+
+        <div class="navbar" id="navbar">
+            
+            <ul class="nav-li">
+                <li><a  href="./index.html">home</a></li>
+                <li><a href="#" onclick="focusSearchBar()">compare</a></li>
+                <li><a href="#">about</a></li>
+                <li><a href="#" >contact us</a></li>
+            </ul>
+        </div> 
+       
+            <i class="fa-solid fa-bars" id="phone_bar"></i>
+
+       
+    
+
+    </header>
+
+    
+    <!-- <h1>Product List</h1> -->
+    <div id="product-list" class="product-list"></div> <!-- Container for products -->
+    
+    <script src="results.js"></script> <!-- Your JS file -->
+</body>
+</html>
